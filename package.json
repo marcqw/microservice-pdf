@@ -1,7 +1,27 @@
 {
+  "name": "microservice-pdf",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/marcqw/microservice-pdf#readme",
+  "bugs": {
+    "url": "https://github.com/marcqw/microservice-pdf/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcqw/microservice-pdf.git"
+  },
+  "license": "MIT",
+  "author": "William Marcq",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "dev": "node --watch src/main.js"
+  },
   "dependencies": {
     "@hono/node-server": "^1.19.6",
     "hono": "^4.10.7",
     "pdf-lib": "^1.17.1"
-  }
+  },
+  "devDependencies": {}
 }
